@@ -10,7 +10,6 @@ def output_to_console(data):
     """
     print("--- Результат виводу ---")
     print(data)
-    print("------------------------")
 
 
 def write_to_file_builtin(file_path, data):
